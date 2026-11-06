@@ -1,5 +1,5 @@
 
-# Biot-Savart
+# [Biot-Savart](https://uoxyc.github.io/em-zoo-st-magnetostatics/items/biot-savart/index.html)
 
 𝐵⃗=𝜇₀/4𝜋∫𝐼 𝑑𝑙⃗×𝑟⃗/𝑟³
 
