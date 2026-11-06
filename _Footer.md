@@ -1,3 +1,6 @@
+
+# Biot-Savart
+
 𝐵⃗=𝜇₀/4𝜋∫𝐼 𝑑𝑙⃗×𝑟⃗/𝑟³
 
 <img width="143" height="45" alt="image" src="https://github.com/user-attachments/assets/3685cc7b-e501-4dde-b2e8-65a234a6a4c9" />
